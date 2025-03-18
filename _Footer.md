@@ -1,1 +1,1 @@
-This wiki page [has been migrated](https://github.com/git-for-windows/git-for-windows.github.io/pull/59) to a new location: [https://gitforwindows.org/_Footer](https://gitforwindows.org/_Footer)
+This wiki page [has been retired](https://github.com/git-for-windows/git-for-windows.github.io/pull/59). All it did was to point to [Git for Windows' governance model](https://gitforwindows.org/governance-model.html).
